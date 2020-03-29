@@ -18,4 +18,4 @@
 ## ToDo list
 * Manage external dictionary to support multiple languages
 * Output a consistent HTML page with multiple graph (cumulative and rate for progression and death)
-* Compute the exponential base for each data series
+* Compute the (moving) exponential base for each data series
