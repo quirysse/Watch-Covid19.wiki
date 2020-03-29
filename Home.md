@@ -14,3 +14,8 @@
 `numpy_array = canada['timeseries']`  
 `population = canada['info']['population']`  
 `death_by_million= numpy_array[-1] / population * 1e6`  
+
+## ToDo list
+* Manage external dictionary to support multiple languages
+* Output a consistent HTML page with multiple graph (cumulative and rate for progression and death)
+* Compute the exponential base for each data series
