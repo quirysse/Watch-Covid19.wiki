@@ -17,5 +17,5 @@
 
 ## ToDo list
 * Manage external dictionary to support multiple languages
-* Output a consistent HTML page with multiple graph (cumulative and rate for progression and death)
+* Better text and legend management: allow custom text form command line? 
 * Estimate the (moving) exponential base for each data series
